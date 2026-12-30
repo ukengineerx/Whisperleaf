@@ -1,0 +1,24 @@
+# Whisperleaf
+
+Dictation for Mac. Hold Fn, speak, and your words are typed into the app you're using. Transcription happens on your Mac, so your audio never leaves it.
+
+**[Download for Mac](https://github.com/ukengineerx/Whisperleaf/releases/latest)**
+
+Needs a Mac with Apple silicon and macOS 14 or later. Understands English, Russian and Ukrainian.
+
+## Install
+
+1. Open the downloaded `.dmg` and drag Whisperleaf to Applications.
+2. Open Whisperleaf. macOS will block it, because the app is not notarized by Apple. Dismiss the warning.
+3. Go to System Settings › Privacy & Security and click **Open Anyway**.
+4. Follow the setup checklist in the app to allow the microphone and Accessibility.
+
+After an update, macOS may ask you to allow these again. If Accessibility is on but not working, remove Whisperleaf from the list and add it again.
+
+## Use
+
+- **Hold Fn** to talk, and let go to finish.
+- **Double-tap Fn** to talk hands-free, and tap once to finish.
+- **Esc** cancels.
+
+Speech recognition by [TinyASR](https://github.com/dkaraush/tinyasr) (Apache 2.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT). Full licences are inside the app.
