@@ -4,7 +4,7 @@ Dictation for Mac. Hold Fn, speak, and your words are typed into the app you're 
 
 **[Download for Mac](https://github.com/ukengineerx/Whisperleaf/releases/latest)**
 
-Needs a Mac with Apple silicon and macOS 14 or later. Understands English, Russian and Ukrainian.
+Needs a Mac with Apple silicon and macOS 14 or later. Understands English, Hindi, Russian and Ukrainian. Choose the language in Settings.
 
 ## Install
 
@@ -20,5 +20,15 @@ After an update, macOS may ask you to allow these again. If Accessibility is on 
 - **Hold Fn** to talk, and let go to finish.
 - **Double-tap Fn** to talk hands-free, and tap once to finish.
 - **Esc** cancels.
+
+## Coming in the next version: modes
+
+Every dictation will start in Clean. Press **Tab** while speaking to switch:
+
+- **Clean** drops filler words, fixes punctuation and applies corrections you make as you speak.
+- **Chat** makes it a short, casual message.
+- **Prompt** sorts it into Goal, Context and Constraints for an AI assistant.
+
+Audio will still be transcribed on your Mac. Modes will send the transcribed text, never the audio, to [Groq](https://groq.com) using your own API key. Without a key, you get the plain transcript.
 
 Speech recognition by [TinyASR](https://github.com/dkaraush/tinyasr) (Apache 2.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT). Full licences are inside the app.
