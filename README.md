@@ -21,14 +21,14 @@ After an update, macOS may ask you to allow these again. If Accessibility is on 
 - **Double-tap Fn** to talk hands-free, and tap once to finish.
 - **Esc** cancels.
 
-## Coming in the next version: modes
+## Modes
 
-Every dictation will start in Clean. Press **Tab** while speaking to switch:
+Every dictation starts in Clean. Press **Tab** while speaking to switch:
 
 - **Clean** drops filler words, fixes punctuation and applies corrections you make as you speak.
 - **Chat** makes it a short, casual message.
 - **Prompt** sorts it into Goal, Context and Constraints for an AI assistant.
 
-Audio will still be transcribed on your Mac. Modes will send the transcribed text, never the audio, to [Groq](https://groq.com) using your own API key. Without a key, you get the plain transcript.
+Modes need your own [Groq](https://groq.com) API key, added in Settings. With a key, the transcribed text is sent to Groq, but never the audio. Without one, nothing is sent and you get the plain transcript.
 
-Speech recognition by [TinyASR](https://github.com/dkaraush/tinyasr) (Apache 2.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT). Full licences are inside the app.
+Speech recognition by [TinyASR](https://github.com/dkaraush/tinyasr) (Apache 2.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT). Mode icons are [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Full licences are inside the app.
